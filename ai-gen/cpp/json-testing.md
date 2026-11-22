@@ -3,6 +3,10 @@ In C++, there is no mainstream, out-of-the-box library that automatically turns 
 
 Because RapidCheck's combinators preserve shrinking automatically, writing a recursive schema interpreter gives you both schema-compliant test data and minimal failing examples.
 
+## 0. my note
+link to json schema reference, example for `enum`:
+* https://json-schema.org/learn/miscellaneous-examples#enumerated-values
+
 ## 1. Recursive Schema-to-Generator Pattern (nlohmann/json + RapidCheck)
 
 Below is a practical starting point that interprets core JSON Schema keywords (type, properties, required, items, enum, minimum/maximum) and returns an `rc::Gen<nlohmann::json>`:
